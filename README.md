@@ -6,6 +6,6 @@ En el ejemplo se muestra como inyectar dependencias y como resolver servicios co
 
 Adiconalmente el caso de uso está basado en una micro instancia de PhalconPHP.
 
-## Dudas y preguntas (Q&A)
+## Artículo original
 
-Para responder o resolver cualquier duda, dejar un comentario en el siguiente artículo: https://www.pedroventura.com/php/trabajando-inyector-dependencias-phalconphp/
+Explicación del ejemplo en https://www.pedroventura.com/desarrollo-arquitectura-software/trabajando-con-el-inyector-de-dependencias-en-phalconphp/
